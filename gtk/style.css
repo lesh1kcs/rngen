@@ -1,0 +1,27 @@
+* {
+    font-family: "JetBrains Mono NL";
+}
+
+window#main-window {
+    background-image: url("potuzhnyiarnold.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+}
+
+#main-content {
+    background-color: transparent;
+}
+
+textview#output-view {
+    background-color: transparent;
+}
+
+window#main-window > * {
+    background-color: transparent;
+}
+
+#frame-view {
+    background-color: rgba(0, 0, 0, 0.5);
+}

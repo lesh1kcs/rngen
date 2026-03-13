@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<gresources>
+  <gresource prefix="/oleksii/potuzhnyi/rngen">
+    <file>gtk/arnoldSTOP.png</file>
+    <file>gtk/style.css</file>
+    <file>gtk/tada-meme.wav</file>
+    <file>gtk/clipboard.wav</file>
+    <file>gtk/stop.wav</file>
+    <file>gtk/starting-theme.wav</file>
+    <file>gtk/copyright-sound.wav</file>
+    <file>gtk/hasta-la-vista.wav</file>
+    <file>gtk/wrongsound.wav</file>
+    <file>gtk/you-are-terminated-louder.wav</file>
+    <file>gtk/potuzhnyiarnold.jpg</file>
+    <file>gtk/potuzhnyiarni.jpg</file>
+  </gresource>
+</gresources>

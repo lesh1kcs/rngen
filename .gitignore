@@ -1,0 +1,6 @@
+.cache
+rngen
+.clangd
+compile_commands.json
+helpers.o
+resources.c
